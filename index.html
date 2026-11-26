@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matemática · UFU</title>
+  <meta name="description" content="Matemática na UFU: três caminhos pra escolher. Licenciatura, Bacharelado e Matemática Aplicada à Tecnologia e Inovação. Universidade pública e gratuita em Uberlândia.">
+  <meta name="theme-color" content="#07070c">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="O mundo roda em matemática. Bora entender o código-fonte?">
+  <meta property="og:description" content="Matemática na UFU: ensinar, pesquisar ou inovar. Três caminhos, uma universidade pública e gratuita.">
+  <meta property="og:url" content="https://matheusguerrero.github.io/matematica-ufu/">
+  <meta property="og:image" content="https://matheusguerrero.github.io/matematica-ufu/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=5">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip" href="#caminhos">Pular para o conteúdo</a>
+
+  <div class="ambient" aria-hidden="true">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+  </div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <div class="wrap">
+      <a class="logo" href="#topo" aria-label="Matemática UFU, início">
+        <span class="logo-mark" aria-hidden="true" style="background: linear-gradient(135deg, var(--pink), var(--violet))">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 8 Q5.5 6 8 6 L20 6"/><path d="M9.5 6 C9.5 11 9 15 7 18.5"/><path d="M15.5 6 L15.5 16 Q15.5 18.5 18 18"/></svg>
+        </span>
+        <span class="logo-text">Matemática <small>· UFU</small></span>
+      </a>
+      <nav aria-label="Seções">
+        <ul class="nav-links">
+          <li><a href="#caminhos">Os 3 caminhos</a></li>
+          <li><a href="#teste">Teste</a></li>
+          <li><a href="#carreiras">Carreiras</a></li>
+          <li><a href="#midia">Na mídia</a></li>
+          <li><a href="#faq">Dúvidas</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-ghost btn-sm" href="https://www.ime.ufu.br/graduacao/matematica" target="_blank" rel="noopener">Site oficial <span class="arrow" aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="topo">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <span class="pill reveal"><span class="dot" aria-hidden="true">🎓</span> 3 formações na UFU · Uberlândia-MG</span>
+          <h1 class="reveal d1 h1-long">O mundo roda em&nbsp;matemática. <span class="grad-text">Bora entender o&nbsp;código&#8209;fonte?</span></h1>
+          <p class="hero-sub reveal d2">Na UFU você entra em <strong>Matemática</strong> e, depois do 1º ano, escolhe o que fazer com ela: <strong>ensinar</strong>, <strong>pesquisar</strong> ou <strong>inovar</strong>. Três formações numa universidade <strong>pública e gratuita</strong>.</p>
+          <div class="hero-ctas reveal d3">
+            <a class="btn btn-primary" href="#caminhos">Ver os 3 caminhos <span aria-hidden="true">↓</span></a>
+            <a class="btn btn-ghost" href="#teste">Qual é a sua cara? <span aria-hidden="true">🤔</span></a>
+          </div>
+          <div class="hero-chips reveal d3" aria-label="Resumo">
+            <span class="chip"><b>1</b> entrada, <b>3</b> formações</span>
+            <span class="chip"><b>70</b> vagas/ano</span>
+            <span class="chip">aulas <b>à tarde</b></span>
+            <span class="chip">Campus <b>Santa Mônica</b></span>
+          </div>
+        </div>
+
+        <div class="viz-wrap reveal d2">
+          <span class="sticker s1">🧮 3 caminhos</span>
+          <span class="sticker s2">💸 R$ 0/mês</span>
+          <div class="viz-card">
+            <div class="viz-bar" aria-hidden="true"><i></i><i></i><i></i><span>fourier.ipynb</span><span class="live">ao vivo</span></div>
+            <canvas id="fourier" role="img" aria-label="Animação de uma série de Fourier: círculos girando, um na ponta do outro, desenham o símbolo pi ou um coração."></canvas>
+            <div class="fourier-ctrl">
+              <div class="shape-toggle" role="group" aria-label="Escolha o desenho">
+                <button type="button" data-shape="pi" aria-pressed="true">π</button>
+                <button type="button" data-shape="heart" aria-pressed="false">❤️</button>
+              </div>
+              <label class="circles" for="circles">círculos: <b id="circles-n">60</b><input id="circles" type="range" min="1" max="120" value="60"></label>
+            </div>
+            <p class="fourier-cap">Isso é uma <strong>série de Fourier</strong>: círculos girando, um na ponta do outro, desenham qualquer forma. Quanto mais círculos, mais perfeito o desenho.</p>
+          </div>
+          <p class="viz-hint"><span aria-hidden="true">👆</span><span><b>Diminui os círculos</b> e vê o desenho se desmanchar. Essa ideia nasceu na matemática pura, está por trás do MP3 e do JPEG, e dá pra ensinar numa aula. Os três caminhos num gráfico só.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>cálculo</span><span>álgebra linear</span><span>geometria</span><span>análise</span><span>equações diferenciais</span><span>probabilidade</span><span>topologia</span><span>modelagem</span><span>programação</span><span>ensino</span>
+        <span>cálculo</span><span>álgebra linear</span><span>geometria</span><span>análise</span><span>equações diferenciais</span><span>probabilidade</span><span>topologia</span><span>modelagem</span><span>programação</span><span>ensino</span>
+      </div>
+    </div>
+
+    <!-- ============ PRA QUE SERVE ============ -->
+    <section class="section" id="servir">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="kicker reveal">“quando eu vou usar isso?”</span>
+          <h2 class="reveal d1">Spoiler: <span class="grad-text-2">agora mesmo</span>, no seu celular.</h2>
+          <p class="lead reveal d2">Quase tudo que você usa no dia a dia tem matemática rodando por trás. Alguns exemplos:</p>
+        </div>
+        <div class="uses">
+          <div class="use reveal"><span class="ico" aria-hidden="true">🔐</span><div><b>Pix e WhatsApp</b><span>A criptografia que protege suas mensagens e pagamentos é feita de teoria dos números.</span></div></div>
+          <div class="use reveal d1"><span class="ico" aria-hidden="true">🤖</span><div><b>Inteligência artificial</b><span>Por dentro, uma IA é álgebra linear, cálculo e otimização. Muita.</span></div></div>
+          <div class="use reveal d2"><span class="ico" aria-hidden="true">🎮</span><div><b>Games e 3D</b><span>Cada cena de jogo é geometria: vetores, matrizes e rotações calculados em tempo real.</span></div></div>
+          <div class="use reveal"><span class="ico" aria-hidden="true">🗺️</span><div><b>GPS</b><span>Sua localização sai de geometria e sistemas de equações com sinais de satélites.</span></div></div>
+          <div class="use reveal d1"><span class="ico" aria-hidden="true">🎧</span><div><b>Música e fotos</b><span>MP3 e JPEG comprimem arquivos usando a mesma ideia de Fourier do gráfico lá em cima.</span></div></div>
+          <div class="use reveal d2"><span class="ico" aria-hidden="true">🌦️</span><div><b>Previsão do tempo</b><span>Equações diferenciais simulam a atmosfera pra dizer se vai chover amanhã.</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3 CAMINHOS ============ -->
+    <section class="section" id="caminhos" style="padding-top:0">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="kicker reveal">escolha seu caminho</span>
+          <h2 class="reveal d1">Uma paixão, <span class="grad-text">três jeitos</span> de viver dela</h2>
+          <p class="lead reveal d2">A partir de 2027, a Matemática da UFU tem <strong>uma entrada só</strong> e <strong>três formações</strong>. Você não precisa decidir tudo agora: dá um ano pra conhecer o curso por dentro.</p>
+        </div>
+
+        <ol class="flow" aria-label="Como funciona a entrada">
+          <li class="flow-step reveal"><b>Entra pelo SiSU</b><span>70 vagas por ano, numa entrada única pro curso de Matemática.</span></li>
+          <li class="flow-step reveal d1"><b>1º ano com todo mundo junto</b><span>Núcleo comum: cálculo, álgebra linear, geometria, computação e mais.</span></li>
+          <li class="flow-step reveal d2"><b>Escolhe seu caminho</b><span>No fim do 1º ano. Mudou de ideia? Dá pra trocar de formação uma vez.</span></li>
+        </ol>
+
+        <div class="paths">
+          <article class="path reveal" style="--c: var(--pink)">
+            <div class="top"><span class="emoji" aria-hidden="true">🍎</span><span class="verb">// ensinar</span></div>
+            <h3>Licenciatura em Matemática</h3>
+            <p>Pra quem quer <strong>ensinar</strong> e fazer a matemática fazer sentido na cabeça de outras pessoas.</p>
+            <div class="meta"><span><b>4</b> anos</span><span><b>6</b> estágios supervisionados</span><span>bolsas <b>PIBID</b> e <b>Residência</b></span></div>
+            <h4>o que rola</h4>
+            <ul>
+              <li>Metodologia de Ensino de Matemática</li>
+              <li>História da Matemática</li>
+              <li>Pensamento Computacional na Educação Matemática</li>
+              <li>Ludicidade e Organização do Ensino de Matemática</li>
+            </ul>
+            <h4>onde atua</h4>
+            <p>Professor de matemática na educação básica, além de editoras, consultorias educacionais e tecnologia educacional.</p>
+          </article>
+
+          <article class="path reveal d1" style="--c: #a78bfa">
+            <div class="top"><span class="emoji" aria-hidden="true">🧠</span><span class="verb">// pesquisar</span></div>
+            <h3>Bacharelado em Matemática</h3>
+            <p>Pra quem quer entender o <strong>porquê</strong> de tudo, encarar problema difícil e criar matemática nova.</p>
+            <div class="meta"><span><b>4</b> anos</span><span>base pro <b>mestrado</b></span><span>matemática <b>pura</b></span></div>
+            <h4>o que rola</h4>
+            <ul>
+              <li>Análise I, II e III</li>
+              <li>Estruturas Algébricas</li>
+              <li>Topologia dos Espaços Métricos e Geometria Diferencial</li>
+              <li>Funções de Variável Complexa e Equações Diferenciais</li>
+            </ul>
+            <h4>onde atua</h4>
+            <p>Pesquisa e carreira acadêmica (via pós-graduação), além de finanças, estatística, indústria e engenharia.</p>
+          </article>
+
+          <article class="path reveal d2" style="--c: var(--lime)">
+            <div class="top"><span class="emoji" aria-hidden="true">🚀</span><span class="new">novo em 2027</span></div>
+            <span class="verb">// inovar</span>
+            <h3>Matemática Aplicada à Tecnologia e Inovação</h3>
+            <p>Pra quem quer usar matemática pra criar <strong>tecnologia</strong>: inteligência artificial, dados e algoritmos.</p>
+            <div class="meta"><span><b>4</b> anos</span><span>foco <b>computacional</b></span><span>IA e <b>dados</b></span></div>
+            <h4>o que rola</h4>
+            <ul>
+              <li>Estrutura de Dados e Introdução à Ciência de Dados</li>
+              <li>Inteligência Computacional e Mineração de Dados</li>
+              <li>Modelagem Matemática</li>
+              <li>Programação Linear e Não Linear (otimização)</li>
+            </ul>
+            <h4>onde atua</h4>
+            <p>Indústria, tecnologia, finanças, startups e pesquisa. Uberlândia é polo de inovação, com o UberHub e o parque tecnológico TecnoUFU.</p>
+          </article>
+        </div>
+
+        <div class="common reveal"><span><strong>No 1º ano, todo mundo junto:</strong></span>
+          <div class="tags"><span>Fundamentos de Matemática Elementar</span><span>Geometria Analítica</span><span>Cálculo I</span><span>Álgebra Linear I</span><span>Geometria Euclidiana Plana</span><span>Matemática Aplicada e Computacional</span><span>Introdução à Computação</span></div>
+        </div>
+
+        <!-- quiz -->
+        <div class="quiz reveal" id="teste">
+          <div class="quiz-head">
+            <span class="kicker">autoconhecimento</span>
+            <h3>Qual caminho é a sua cara? 🤔</h3>
+            <p>Quatro perguntas rápidas pra você se conhecer melhor. Responda com sinceridade, não tem resposta errada.</p>
+            <p><strong>Papo reto:</strong> nas três formações a matemática é o coração do curso. O que muda é o que você faz com ela.</p>
+          </div>
+          <div class="quiz-body" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CARREIRAS ============ -->
+    <section class="section" id="carreiras" style="padding-top:0">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="kicker reveal">onde dá pra chegar</span>
+          <h2 class="reveal d1">Onde você pode trabalhar</h2>
+          <p class="lead reveal d2">Quem domina matemática aprende qualquer outra coisa mais rápido. Por isso tem espaço em <strong>muito</strong> lugar.</p>
+        </div>
+        <div class="jobs">
+          <article class="job reveal">
+            <img src="https://images.unsplash.com/photo-1511629091441-ee46146481b6?auto=format&fit=crop&w=900&q=75" srcset="https://images.unsplash.com/photo-1511629091441-ee46146481b6?auto=format&fit=crop&w=600&q=75 600w, https://images.unsplash.com/photo-1511629091441-ee46146481b6?auto=format&fit=crop&w=900&q=75 900w, https://images.unsplash.com/photo-1511629091441-ee46146481b6?auto=format&fit=crop&w=1200&q=75 1200w" sizes="(max-width: 620px) 100vw, (max-width: 1020px) 50vw, 380px" alt="Professor escrevendo equações num quadro verde, visto do fundo da sala de aula" loading="lazy" decoding="async">
+            <div class="job-body"><span class="tag">#educação</span><h3>🍎 Escola &amp; educação</h3><p>Dar aula no ensino fundamental e médio, em cursinhos e projetos de olimpíada. Professor de matemática faz falta no país.</p></div>
+          </article>
+          <article class="job reveal d1">
+            <img src="https://images.unsplash.com/photo-1770719269462-d3c1ed7e184f?auto=format&fit=crop&w=900&q=75" srcset="https://images.unsplash.com/photo-1770719269462-d3c1ed7e184f?auto=format&fit=crop&w=600&q=75 600w, https://images.unsplash.com/photo-1770719269462-d3c1ed7e184f?auto=format&fit=crop&w=900&q=75 900w, https://images.unsplash.com/photo-1770719269462-d3c1ed7e184f?auto=format&fit=crop&w=1200&q=75 1200w" sizes="(max-width: 620px) 100vw, (max-width: 1020px) 50vw, 380px" alt="Quadro-negro iluminado em roxo, cheio de símbolos e fórmulas matemáticas" loading="lazy" decoding="async">
+            <div class="job-body"><span class="tag">#pesquisa</span><h3>🧠 Universidade &amp; pesquisa</h3><p>Mestrado, doutorado e carreira acadêmica: criar matemática nova e formar as próximas gerações.</p></div>
+          </article>
+          <article class="job reveal d2">
+            <img src="https://images.unsplash.com/photo-1759661881353-5b9cc55e1cf4?auto=format&fit=crop&w=900&q=75" srcset="https://images.unsplash.com/photo-1759661881353-5b9cc55e1cf4?auto=format&fit=crop&w=600&q=75 600w, https://images.unsplash.com/photo-1759661881353-5b9cc55e1cf4?auto=format&fit=crop&w=900&q=75 900w, https://images.unsplash.com/photo-1759661881353-5b9cc55e1cf4?auto=format&fit=crop&w=1200&q=75 1200w" sizes="(max-width: 620px) 100vw, (max-width: 1020px) 50vw, 380px" alt="Tela escura com código de programação iluminada em vermelho e azul" loading="lazy" decoding="async">
+            <div class="job-body"><span class="tag">#tech</span><h3>🤖 Tech &amp; IA</h3><p>Algoritmos, inteligência artificial, criptografia e computação científica. Por baixo de todo código, tem matemática.</p></div>
+          </article>
+          <article class="job reveal">
+            <img src="https://images.unsplash.com/photo-1773266110858-acb9b6c43b15?auto=format&fit=crop&w=900&q=75" srcset="https://images.unsplash.com/photo-1773266110858-acb9b6c43b15?auto=format&fit=crop&w=600&q=75 600w, https://images.unsplash.com/photo-1773266110858-acb9b6c43b15?auto=format&fit=crop&w=900&q=75 900w, https://images.unsplash.com/photo-1773266110858-acb9b6c43b15?auto=format&fit=crop&w=1200&q=75 1200w" sizes="(max-width: 620px) 100vw, (max-width: 1020px) 50vw, 380px" alt="Painel com dados do mercado financeiro atrás de um vidro com reflexos da cidade" loading="lazy" decoding="async">
+            <div class="job-body"><span class="tag">#finanças</span><h3>💰 Mercado financeiro</h3><p>Bancos, seguradoras e fintechs buscam quem modela risco, preço e investimento com matemática pesada.</p></div>
+          </article>
+          <article class="job reveal d1">
+            <img src="https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?auto=format&fit=crop&w=900&q=75" srcset="https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?auto=format&fit=crop&w=600&q=75 600w, https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?auto=format&fit=crop&w=900&q=75 900w, https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?auto=format&fit=crop&w=1200&q=75 1200w" sizes="(max-width: 620px) 100vw, (max-width: 1020px) 50vw, 380px" alt="Três jovens engenheiros olhando um notebook num laboratório de robótica" loading="lazy" decoding="async">
+            <div class="job-body"><span class="tag">#inovação</span><h3>🚀 Indústria &amp; inovação</h3><p>Modelagem, simulação e otimização pra criar produtos, melhorar processos e tirar ideias do papel.</p></div>
+          </article>
+          <article class="job reveal d2">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=900&q=75" srcset="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=600&q=75 600w, https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=900&q=75 900w, https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1200&q=75 1200w" sizes="(max-width: 620px) 100vw, (max-width: 1020px) 50vw, 380px" alt="A curva azul da Terra vista da órbita, com parte de um módulo espacial" loading="lazy" decoding="async">
+            <div class="job-body"><span class="tag">#ciência</span><h3>🛰️ Ciência &amp; espaço</h3><p>Satélites, clima, energia e saúde: toda área que precisa de modelo matemático precisa de quem saiba fazer.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GREEN FLAGS ============ -->
+    <section class="section" id="porque" style="padding-top:0">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="kicker reveal">por que a UFU?</span>
+          <h2 class="reveal d1">Green flags ✅</h2>
+        </div>
+        <div class="flags">
+          <div class="flag reveal"><span class="check">green flag</span><div class="num">R$&nbsp;0</div><p><b>Zero mensalidade.</b> Universidade federal, pública e gratuita.</p></div>
+          <div class="flag reveal d1"><span class="check">green flag</span><div class="num grad-text">99<small>/100</small></div><p><b>Professores doutores:</b> 99 dos 100 docentes do IME têm doutorado.</p></div>
+          <div class="flag reveal d2"><span class="check">green flag</span><div class="num">1 → 3</div><p><b>Uma entrada, três formações.</b> E dá pra trocar de caminho uma vez.</p></div>
+          <div class="flag reveal d3"><span class="check">green flag</span><div class="num">1967</div><p><b>Tradição:</b> o curso de Matemática da UFU foi criado em 1967.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NA MÍDIA ============ -->
+    <section class="section" id="midia" style="padding-top:0">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="kicker reveal">não é hype, é fato</span>
+          <h2 class="reveal d1">A matemática tá em alta (e a mídia tá falando)</h2>
+        </div>
+        <div class="news">
+          <a class="news-card feat reveal" style="--c: var(--lime)" href="https://comunica.ufu.br/noticias/2026/10/ufu-oficializa-novidades-na-graduacao-e-na-pos-graduacao" target="_blank" rel="noopener">
+            <div class="news-meta"><span class="outlet">Comunica UFU</span><span>out/2026</span></div>
+            <span class="stat grad-text">curso novo</span>
+            <h3>UFU oficializa novidades na Graduação e na Pós-Graduação</h3>
+            <p>O Conselho Universitário aprovou o <strong style="color:var(--text)">Bacharelado em Matemática Aplicada à Tecnologia e Inovação</strong>. A nova estrutura vale a partir do ingresso de 2027, com entrada única pelo SiSU e escolha do percurso depois do 1º ano.</p>
+            <span class="read">Ler matéria <span class="arrow" aria-hidden="true">↗</span></span>
+          </a>
+          <a class="news-card reveal d1" style="--c: #ff5a5f" href="https://www.bbc.com/portuguese/articles/c04rj7jl4e1o" target="_blank" rel="noopener">
+            <div class="news-meta"><span class="outlet">BBC News Brasil</span><span>mar/2024</span></div>
+            <span class="stat">disputa</span>
+            <h3>Por que universidades e empresas disputam matemáticos no Brasil</h3>
+            <p>Bancos, consultorias e startups recrutam estudantes de matemática ainda na faculdade.</p>
+            <span class="read">Ler matéria <span class="arrow" aria-hidden="true">↗</span></span>
+          </a>
+          <a class="news-card reveal" style="--c: var(--cyan)" href="https://agencia.fapesp.br/profissoes-intensivas-em-matematica-sao-as-que-mais-crescem-no-mundo-brasil-ainda-esta-defasado/52101" target="_blank" rel="noopener">
+            <div class="news-meta"><span class="outlet">Agência FAPESP</span><span>jul/2024</span></div>
+            <span class="stat">2×</span>
+            <h3>Profissões intensivas em matemática são as que mais crescem no mundo</h3>
+            <p>Segundo estudo apresentado pelo IMPA, essas profissões pagam o dobro da média salarial nacional e geram 7,6% dos empregos no Brasil.</p>
+            <span class="read">Ler matéria <span class="arrow" aria-hidden="true">↗</span></span>
+          </a>
+          <a class="news-card reveal d1" style="--c: #ffd23f" href="https://impa.br/notices/brasil-conquista-cinco-pratas-e-um-bronze-na-imo-2026-e-fica-em-11o-lugar-no-mundo/" target="_blank" rel="noopener">
+            <div class="news-meta"><span class="outlet">IMPA</span><span>jul/2026</span></div>
+            <span class="stat">11º 🥈</span>
+            <h3>Com cinco pratas e um bronze, Brasil fica em 11º lugar na IMO 2026</h3>
+            <p>Foi a posição do Brasil na Olimpíada Internacional de Matemática. Os seis estudantes do time são medalhistas da OBMEP.</p>
+            <span class="read">Ler matéria <span class="arrow" aria-hidden="true">↗</span></span>
+          </a>
+          <a class="news-card reveal d2" style="--c: var(--pink)" href="https://revistapesquisa.fapesp.br/crise-nos-programas-de-licenciatura/" target="_blank" rel="noopener">
+            <div class="news-meta"><span class="outlet">Revista Pesquisa FAPESP</span><span>out/2023</span></div>
+            <span class="stat">10 estados</span>
+            <h3>Crise nos programas de licenciatura</h3>
+            <p>É onde faltariam professores de matemática, segundo estudo do Inep citado pela reportagem. Ou seja: quem ensina matemática faz falta.</p>
+            <span class="read">Ler matéria <span class="arrow" aria-hidden="true">↗</span></span>
+          </a>
+          <a class="news-card reveal" style="--c: var(--violet)" href="https://revistapesquisa.fapesp.br/a-criptografia-que-promete-esconder-dados-ate-da-nuvem/" target="_blank" rel="noopener">
+            <div class="news-meta"><span class="outlet">Revista Pesquisa FAPESP</span><span>jun/2026</span></div>
+            <span class="stat">🔐 primos</span>
+            <h3>A criptografia que promete esconder dados até da nuvem</h3>
+            <p>Do que acontece quando você manda um prompt pro ChatGPT aos números primos que protegem seus dados.</p>
+            <span class="read">Ler matéria <span class="arrow" aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq" style="padding-top:0">
+      <div class="wrap faq-grid">
+        <div>
+          <span class="kicker reveal">faq</span>
+          <h2 class="reveal d1 h2-sm">Perguntas que você talvez tenha vergonha de fazer 👀</h2>
+          <figure class="faq-photo reveal d2">
+            <img src="https://images.unsplash.com/photo-1581090124321-d19ad6d7cd5a?auto=format&fit=crop&w=900&q=75" srcset="https://images.unsplash.com/photo-1581090124321-d19ad6d7cd5a?auto=format&fit=crop&w=600&q=75 600w, https://images.unsplash.com/photo-1581090124321-d19ad6d7cd5a?auto=format&fit=crop&w=900&q=75 900w" sizes="(max-width: 900px) 100vw, 440px" alt="Quatro jovens resolvendo contas juntos num quadro branco" loading="lazy" decoding="async">
+            <figcaption>sem pergunta boba por aqui ✌️</figcaption>
+          </figure>
+        </div>
+        <div class="faq">
+          <details class="reveal">
+            <summary>Tem muita matemática? <span class="plus" aria-hidden="true">+</span></summary>
+            <div class="ans"><p>Tem, e ela é o coração das três formações: <strong>cálculo, álgebra, geometria e análise</strong> do começo ao fim. Se você curte esse tipo de raciocínio, vai se sentir em casa. Na dúvida, faça o <a href="#teste">teste</a> e olhe as grades no site oficial.</p></div>
+          </details>
+          <details class="reveal">
+            <summary>Como funciona a entrada? <span class="plus" aria-hidden="true">+</span></summary>
+            <div class="ans"><p>A partir de 2027, a entrada é <strong>única, pelo SiSU</strong>: 70 vagas por ano para o curso de Matemática. Todo mundo faz o 1º ano junto e, no fim dele, escolhe a formação. Editais e datas ficam no <a href="https://www.ime.ufu.br/graduacao/matematica" target="_blank" rel="noopener">site oficial</a>. (Esta página é sobre o curso do Campus Santa Mônica, em Uberlândia. A UFU também tem Matemática em Ituiutaba, que é outro curso.)</p></div>
+          </details>
+          <details class="reveal">
+            <summary>E se eu me arrepender da escolha? <span class="plus" aria-hidden="true">+</span></summary>
+            <div class="ans"><p>Dá pra pedir <strong>troca de formação uma vez</strong>, dentro do prazo do curso. E quem termina uma formação pode continuar na UFU pra cursar outra.</p></div>
+          </details>
+          <details class="reveal">
+            <summary>Licenciatura só serve pra dar aula? <span class="plus" aria-hidden="true">+</span></summary>
+            <div class="ans"><p>O foco é formar <strong>professores de matemática</strong> pra educação básica, uma profissão que faz falta no país. Mas a formação também abre portas em editoras, consultorias educacionais, tecnologia educacional e pesquisa em ensino.</p></div>
+          </details>
+          <details class="reveal">
+            <summary>Que horas são as aulas? Tem bolsa? <span class="plus" aria-hidden="true">+</span></summary>
+            <div class="ans"><p>As aulas são <strong>à tarde</strong> (turno vespertino), no Campus Santa Mônica. O curso é gratuito e ainda tem oportunidades de bolsa: <strong>PET Matemática</strong>, PIBID e Residência Pedagógica (pra licenciatura), iniciação científica e monitoria.</p></div>
+          </details>
+          <details class="reveal">
+            <summary>Eu faço OBMEP. Isso ajuda? <span class="plus" aria-hidden="true">+</span></summary>
+            <div class="ans"><p>Muito! O IME sedia a <strong>coordenação regional da OBMEP</strong> desde 2004 e organiza as Maratonas de Matemática. Medalhistas também podem concorrer a bolsas de iniciação científica do PICME durante a graduação.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="section" style="padding-top:0">
+      <div class="wrap">
+        <div class="cta reveal">
+          <div class="cta-bars" aria-hidden="true"></div>
+          <span class="kicker" style="justify-content:center">próximo passo</span>
+          <h2>Seu futuro tem solução. <span class="grad-text">E ela é exata.</span> 📐</h2>
+          <p class="lead">Grades, professores e tudo sobre as três formações estão no site oficial do IME. Bora dar uma olhada?</p>
+          <a class="btn btn-primary" href="https://www.ime.ufu.br/graduacao/matematica" target="_blank" rel="noopener">Ir pro site oficial <span class="arrow" aria-hidden="true">↗</span></a>
+          <p class="contact">Dúvidas? Fala com a coordenação: <a href="mailto:cocma@ime.ufu.br">cocma@ime.ufu.br</a> · Siga o <a href="https://www.instagram.com/petmatufu/" target="_blank" rel="noopener">PET Matemática</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p><strong style="color:var(--muted)">Matemática</strong> · Instituto de Matemática e Estatística (IME) · Universidade Federal de Uberlândia · Uberlândia-MG. Página de divulgação baseada nos Projetos Pedagógicos dos três graus (PPCs 2027); as informações oficiais estão no <a href="https://www.ime.ufu.br/graduacao/matematica" target="_blank" rel="noopener">site do curso</a>.</p>
+      <p>Fotos via Unsplash: <a href="https://unsplash.com/photos/TVSRWmnW8Us" target="_blank" rel="noopener">Tra Nguyen</a>, <a href="https://unsplash.com/photos/aTpgq-1PdrU" target="_blank" rel="noopener">Erwan Hesry</a>, <a href="https://unsplash.com/photos/n3ba57RKVNs" target="_blank" rel="noopener">Jakub Żerdzicki</a>, <a href="https://unsplash.com/photos/EuIqk6LpUU0" target="_blank" rel="noopener">Daniel</a>, <a href="https://unsplash.com/photos/bIltCMXIwRE" target="_blank" rel="noopener">ThisisEngineering</a>, <a href="https://unsplash.com/photos/yZygONrUBe8" target="_blank" rel="noopener">NASA</a> e <a href="https://unsplash.com/photos/ZH_58Z1blrI" target="_blank" rel="noopener">ThisisEngineering</a>.</p>
+    </div>
+  </footer>
+
+  <script src="main.js?v=2"></script>
+</body>
+</html>
