@@ -6,7 +6,7 @@ Página de divulgação do curso de **Matemática** da Universidade Federal de U
 - Bacharelado em Matemática
 - Bacharelado em Matemática Aplicada à Tecnologia e Inovação (novo, a partir de 2027)
 
-🔗 **No ar:** https://matheusguerrero.github.io/matematica-ufu/
+🔗 **No ar:** https://vem-pro-ime.github.io/matematica/
 🎓 **Site oficial do curso:** https://www.ime.ufu.br/graduacao/matematica
 
 ## O que tem na página
