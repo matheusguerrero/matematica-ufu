@@ -46,7 +46,7 @@
   if (quiz) {
     var PATHS = {
       L: { name: "Licenciatura em Matemática", emoji: "🍎", c: "var(--pink)",
-           text: "Você tem vibe de quem ensina: curte ver a ficha cair na cabeça dos outros. A licenciatura forma professores de matemática, gente que muda vidas (e que o Brasil precisa muito)." },
+           text: "Você tem jeito de quem ensina: curte ver a ficha cair na cabeça dos outros. A licenciatura forma professores de matemática, gente que muda vidas (e que o Brasil precisa muito)." },
       B: { name: "Bacharelado em Matemática", emoji: "🧠", c: "var(--violet)",
            text: "Você quer saber o porquê de tudo e não foge de problema difícil. O bacharelado é o caminho da matemática pura e da pesquisa, com porta aberta pra mestrado e doutorado." },
       A: { name: "Matemática Aplicada à Tecnologia e Inovação", emoji: "🚀", c: "var(--lime)",
@@ -60,7 +60,7 @@
       { q: "Qual frase é mais a sua cara?", o: [
         ["L", "“Amo quando alguém entende algo por minha causa.”"],
         ["B", "“Prefiro um problema difícil a dez fáceis.”"],
-        ["A", "“Quero ver a matemática virar app, produto ou solução.”"]] },
+        ["A", "“Quero ver a matemática virar aplicativo, produto ou solução.”"]] },
       { q: "Um sábado de estudos perfeito seria…", o: [
         ["L", "montar um resumo tão bom que viraria aula"],
         ["B", "passar horas numa questão de olimpíada"],
@@ -68,7 +68,7 @@
       { q: "Daqui a 10 anos, você se imagina…", o: [
         ["L", "numa sala de aula, fazendo diferença na vida de estudantes"],
         ["B", "numa universidade ou centro de pesquisa, criando matemática nova"],
-        ["A", "numa empresa de tecnologia, startup ou indústria, inovando"]] }
+        ["A", "numa empresa de tecnologia ou na indústria, inovando"]] }
     ];
 
     var body = quiz.querySelector(".quiz-body");
